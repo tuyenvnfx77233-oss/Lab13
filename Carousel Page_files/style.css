@@ -1,0 +1,22 @@
+.bg-img1 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url(./themes1.jpg);
+}
+.bg-img2 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url(./themes2.jpg);
+}
+.bg-img3 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url(./themes3.jpg);
+}
+
+img {
+  background-color: #000;
+  width: 100%; /* Chiếm toàn bộ chiều rộng của container */
+  height: 100%; /* Chiếm toàn bộ chiều cao của container */
+  object-fit: cover; /* Giữ tỷ lệ hình ảnh và kéo dài hình ảnh để phủ kín container mà không bị méo */
+}
